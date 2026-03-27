@@ -1,0 +1,22 @@
+{
+  "name": "telegram-bot-ai",
+  "version": "1.0.0",
+  "description": "Telegram Bot AI Bluesminds",
+  "main": "bot.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc.9",
+    "dotenv": "^16.6.1",
+    "lowdb": "^7.0.1",
+    "node-telegram-bot-api": "^0.64.0",
+    "openai": "^4.104.0",
+    "qrcode-terminal": "^0.12.0",
+    "tough-cookie": "^6.0.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
